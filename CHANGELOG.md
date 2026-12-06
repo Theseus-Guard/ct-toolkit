@@ -9,6 +9,16 @@ _(Note: This project uses `python-semantic-release` for automated versioning and
 
 ## [Unreleased]
 
+## [0.5.3] - 2026-12-07
+
+### Security
+
+- **filelock fix** — `filelock` `<= 4.2.12` could remove unrelated empty directories through `ReadWriteLock` (Dependabot alert #128, medium). The override now requires `filelock>=4.3.0`; the lock resolves `filelock` to 4.3.3.
+
+### Validation
+
+- Full test suite: 635 passed, 13 skipped.
+
 ## [0.5.2] - 2026-11-14
 
 ### Security

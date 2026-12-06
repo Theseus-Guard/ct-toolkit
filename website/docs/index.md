@@ -163,7 +163,7 @@ Inspect HMAC provenance chain integrity, L1/L2/L3 divergence tier distribution, 
 
 | Metric        | Status                                                                                                                                                                                                              |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Version**   | ✅ `v0.5.2`                                                                                                                                                                                                         |
+| **Version**   | ✅ `v0.5.3`                                                                                                                                                                                                         |
 | **Tests**     | ✅ 635 passed, 13 skipped                                                                                                                                                                                            |
 | **Coverage**  | ✅ 90%+                                                                                                                                                                                                             |
 | **PyPI**      | ✅ `pip install ct-toolkit`                                                                                                                                                                                         |
