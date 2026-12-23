@@ -9,6 +9,16 @@ _(Note: This project uses `python-semantic-release` for automated versioning and
 
 ## [Unreleased]
 
+## [0.5.4] - 2026-12-23
+
+### Security
+
+- **docutils fix** — `docutils` `< 0.23.1` had a TeX injection in the LaTeX writer through image URIs (GHSA-c3cf-rq9c-2hg9, CVE-2026-144963, Dependabot alert #132, high) and unescaped image alt text in the HTML writers allowing XSS (GHSA-v94f-35v7-v735, CVE-2026-144966, Dependabot alert #133, medium). The lock now resolves `docutils` to 0.23.2.
+
+### Validation
+
+- Full test suite: 635 passed, 13 skipped.
+
 ## [0.5.3] - 2026-12-07
 
 ### Security

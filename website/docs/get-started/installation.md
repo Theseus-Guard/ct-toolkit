@@ -141,7 +141,7 @@ Always use a virtual environment in production:
 
 ```python
 import ct_toolkit
-print(ct_toolkit.__version__)  # e.g. 0.5.3
+print(ct_toolkit.__version__)  # e.g. 0.5.4
 ```
 
 Or run a quick sanity check:
